@@ -75,9 +75,9 @@ def gerar():
       <span class="art-more">Ler artigo \u2192</span>
     </div>'''
 
-        # Recentes: tudo que sobrou do destaque, do mais novo pro mais antigo
-        # (o index.json ja vem nessa ordem).
-        recentes_list = resto
+        # Recentes: todos os artigos, do mais novo pro mais antigo, inclusive o
+        # que esta no destaque (o index.json ja vem nessa ordem).
+        recentes_list = list(arts)
 
         # Destaques: artigos elaborados (>=8 min de leitura, conteudo mais
         # aprofundado) primeiro; se ficar abaixo de um piso minimo, completa
