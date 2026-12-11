@@ -8,7 +8,7 @@ from datetime import date
 from collections import defaultdict
 
 # ---------- ÚNICA coisa a editar a cada publicação ----------
-DATE = "2026-12-09"  # <- editar aqui a cada publicacao  # AAAA-MM-DD da publicação de hoje
+DATE = "2026-12-11"  # <- editar aqui a cada publicacao  # AAAA-MM-DD da publicação de hoje
 # DATE_DISPLAY e DATE_SHORT são derivados automaticamente abaixo, não editar.
 
 _MESES_PT = ["", "jan", "fev", "mar", "abr", "mai", "jun",
