@@ -120,3 +120,20 @@ a[style*="background:var(--card)"]{overflow-wrap:anywhere}
 .logo-sub{font-size:8px;letter-spacing:4px;color:var(--muted);text-transform:uppercase;font-weight:300}
 .foot-mark{height:32px;width:auto;display:block;margin:0 auto 12px;opacity:0.9}
 @media(max-width:900px){.logo-img{height:32px}.logo-name{font-size:15px;letter-spacing:3px}.logo-sub{font-size:7px;letter-spacing:3px}}
+
+/* botão do bloco final e do topo do artigo: quebra linha no celular em vez de vazar */
+.btn-whatsapp{max-width:100%}
+@media(max-width:600px){
+.article-cta-bottom{padding:2rem 1.25rem}
+.btn-whatsapp.large{white-space:normal;width:100%;justify-content:center;text-align:center;padding:15px 16px;letter-spacing:1px;line-height:1.4}
+.article-cta-top{padding:1.1rem 1.25rem}
+.article-cta-top .btn-whatsapp{white-space:normal;width:100%;justify-content:center;text-align:center}
+}
+/* telas muito estreitas (320px): cabeçalho não pode passar da largura */
+@media(max-width:380px){
+.header-inner{padding:0 1rem}
+.nav-cta{padding:8px 10px;letter-spacing:1px}
+.logo-name{letter-spacing:2px}
+.logo-sub{letter-spacing:2px}
+}
+@media(max-width:600px){.btn-whatsapp{white-space:normal;text-align:center;justify-content:center;line-height:1.4}}
